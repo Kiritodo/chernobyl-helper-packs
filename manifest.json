@@ -39,9 +39,9 @@
         "de_whistle": 34
       },
       "file": "packs/builtin_default.dat",
-      "sha": "3db777d3609aa303",
-      "sha256": "3db777d3609aa303",
-      "size": 1695735
+      "sha": "8c803b3ef7099e62",
+      "sha256": "8c803b3ef7099e62",
+      "size": 1699228
     },
     {
       "id": "builtin_5x5_2x2",
@@ -79,9 +79,9 @@
         "de_whistle": 10
       },
       "file": "packs/builtin_5x5_2x2.dat",
-      "sha": "170dc690ab22c0c3",
-      "sha256": "170dc690ab22c0c3",
-      "size": 764917
+      "sha": "9451627e5eb3228e",
+      "sha256": "9451627e5eb3228e",
+      "size": 767039
     },
     {
       "id": "builtin_best_5v5",
@@ -115,9 +115,9 @@
         "de_whistle": 6
       },
       "file": "packs/builtin_best_5v5.dat",
-      "sha": "6f2569c635460fc7",
-      "sha256": "6f2569c635460fc7",
-      "size": 856928
+      "sha": "8eb5b25cf5ef9564",
+      "sha256": "8eb5b25cf5ef9564",
+      "size": 859302
     },
     {
       "id": "builtin_trust_weiz",
@@ -125,7 +125,7 @@
       "author": "sshunko",
       "kind": "Grenades",
       "default_enabled": false,
-      "total_count": 945,
+      "total_count": 944,
       "map_counts": {
         "cs_agency": 39,
         "cs_italy": 57,
@@ -137,7 +137,7 @@
         "de_dust2": 77,
         "de_inferno": 136,
         "de_memento": 16,
-        "de_mirage": 130,
+        "de_mirage": 129,
         "de_nuke": 50,
         "de_overpass": 48,
         "de_palais": 16,
@@ -148,9 +148,9 @@
         "de_warden": 24
       },
       "file": "packs/builtin_trust_weiz.dat",
-      "sha": "d729f63376d67bc1",
-      "sha256": "d729f63376d67bc1",
-      "size": 803786
+      "sha": "cae62059a8ffba77",
+      "sha256": "cae62059a8ffba77",
+      "size": 804278
     },
     {
       "id": "builtin_legit",
@@ -173,9 +173,9 @@
         "de_vertigo": 73
       },
       "file": "packs/builtin_legit.dat",
-      "sha": "4fdc7fca18e99af3",
-      "sha256": "4fdc7fca18e99af3",
-      "size": 1722531
+      "sha": "e11dc2568acda407",
+      "sha256": "e11dc2568acda407",
+      "size": 1724649
     },
     {
       "id": "builtin_wallbangs",
@@ -207,9 +207,9 @@
         "de_whistle": 14
       },
       "file": "packs/builtin_wallbangs.dat",
-      "sha": "10ce953e0b0cd180",
-      "sha256": "10ce953e0b0cd180",
-      "size": 66775
+      "sha": "ad6080f87145fa68",
+      "sha256": "ad6080f87145fa68",
+      "size": 66567
     }
   ]
 }
