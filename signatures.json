@@ -3,7 +3,7 @@
     "module": "client.dll",
     "reflect_pawn_state": "48 89 5C 24 ? 56 57 41 56 48 83 EC 60 48 8D 05",
     "prologue_len": 13,
-    "sym_pattern": "48 0F BF 89 ? ? 00 00 66 85 C9 78 ? 0F B6 87 ? ? 00 00 48 8B D1 49 8B 48 10 49 8B 84 C1 ? ? ? ? 48 8B 14 D1 48 89 10",
+    "sym_pattern": "48 0F BF 89 ? ? 00 00 66 85 C9 78 ? 0F B6 87 ? ? 00 00 48 8B D1 49 8B 48 10 49 8B 84 C1 ? ? ? ? 48 8B 14 D1 48 89 42 18",
     "pitch_pattern": "0F B7 97 ? ? 00 00 66 85 D2 78 ? 4C 8D 44 24 20 E8"
   },
   "fx_fire_bullets": {
