@@ -1,8 +1,4 @@
 {
-  "game_version": "1.42.0.1",
-  "client_version": 2000950,
-  "source_revision": 11268945,
-  "strict_version": true,
   "anim_hook": {
     "module": "client.dll",
     "reflect_pawn_state": "48 89 5C 24 ? 56 57 41 56 48 83 EC 60 48 8D 05",
